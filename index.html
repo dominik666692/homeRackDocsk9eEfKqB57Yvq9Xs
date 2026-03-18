@@ -1,13 +1,23 @@
 <!DOCTYPE html>
 <html>
+<head>
+  <style>
+    #content { display: none; }
+  </style>
+</head>
 <body>
-<script>
-  const key = new URLSearchParams(window.location.search).get('key');
-  if (key === 'changeme') {
-    document.body.innerHTML = '<p>hello world</p>';
-  } else {
-    document.body.innerHTML = '<p>401 unauthorized</p>';
-  }
-</script>
+  <div id="content">
+    <p>hello world</p>
+    <!-- your stuff goes here -->
+  </div>
+
+  <script>
+    const key = new URLSearchParams(window.location.search).get('key');
+    if (key === 'changeme') {
+      document.getElementById('content').style.display = 'block';
+    } else {
+      document.body.innerHTML = '<p>401 unauthorized</p>';
+    }
+  </script>
 </body>
 </html>
