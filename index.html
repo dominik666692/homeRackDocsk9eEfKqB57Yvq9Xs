@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+  const key = new URLSearchParams(window.location.search).get('key');
+  if (key === 'changeme') {
+    document.body.innerHTML = '<p>hello world</p>';
+  } else {
+    document.body.innerHTML = '<p>401 unauthorized</p>';
+  }
+</script>
+</body>
+</html>
